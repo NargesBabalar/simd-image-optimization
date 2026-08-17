@@ -1,0 +1,13 @@
+build/
+out/
+bin/
+output/
+*.exe
+*.o
+*.obj
+*.pdb
+*.ilk
+.vscode/
+.idea/
+*.tmp
+
